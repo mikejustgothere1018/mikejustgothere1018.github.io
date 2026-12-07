@@ -1,0 +1,1223 @@
+
+/* ==========================================
+   THE BEYONCÉ VAULT
+   Fashion Archive Collection
+   HTML + CSS ONLY
+   ========================================== */
+
+
+/* ===== 1. BASIC SETTINGS ===== */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #110d16;
+  color: #fff2f4;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h1, h2, h3, p {
+  margin-top: 0;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+::selection {
+  background: #f1a5cd;
+  color: #180e1c;
+}
+
+
+/* ==========================================
+   HOMEPAGE
+   ========================================== */
+
+
+/* ===== 2. TOP BAR ===== */
+
+.top-bar {
+  background: #1d1425;
+  border-bottom: 1px solid #745674;
+
+  padding: 20px 5%;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+
+  font-size: 11px;
+  letter-spacing: 1.5px;
+}
+
+.logo {
+  font-size: 18px;
+  font-weight: bold;
+  color: #f2c0df;
+}
+
+.top-bar a:hover {
+  color: #ffb9dc;
+}
+
+
+/* ===== 3. HERO SECTION ===== */
+
+.hero {
+  position: relative;
+  min-height: 680px;
+
+  padding: 95px 6% 30px;
+
+  text-align: center;
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      circle at 20% 35%,
+      rgba(190, 70, 135, 0.32),
+      transparent 40%
+    ),
+    radial-gradient(
+      circle at 85% 75%,
+      rgba(80, 80, 180, 0.28),
+      transparent 40%
+    ),
+    linear-gradient(
+      135deg,
+      #100a17,
+      #361a36,
+      #11101f
+    );
+}
+
+/* Sparkles */
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+
+  background-image:
+    radial-gradient(
+      circle,
+      rgba(255,255,255,0.9) 1px,
+      transparent 2px
+    ),
+    radial-gradient(
+      circle,
+      rgba(244,176,219,0.9) 1px,
+      transparent 2px
+    );
+
+  background-size: 90px 100px, 140px 160px;
+  background-position: 12px 20px, 60px 80px;
+
+  animation: sparkle 5s ease-in-out infinite alternate;
+}
+
+@keyframes sparkle {
+  from {
+    opacity: 0.25;
+  }
+
+  to {
+    opacity: 0.75;
+  }
+}
+
+.hero > * {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-stars {
+  color: #f6c9e4;
+  font-size: 30px;
+  letter-spacing: 14px;
+  margin-bottom: 30px;
+}
+
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #eac5df;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(65px, 10vw, 155px);
+  font-weight: normal;
+
+  line-height: 0.95;
+  letter-spacing: -4px;
+
+  margin: 35px auto;
+}
+
+.hero h1 span {
+  display: block;
+  font-style: italic;
+
+  background: linear-gradient(
+    90deg,
+    #ffffff,
+    #d4d7ea,
+    #e8abd2,
+    #f8d9ac,
+    #b1c6e7,
+    #ffffff
+  );
+
+  background-size: 200% 100%;
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+
+  animation: metallic 7s ease infinite alternate;
+}
+
+@keyframes metallic {
+  from {
+    background-position: 0% 50%;
+  }
+
+  to {
+    background-position: 100% 50%;
+  }
+}
+
+.hero-description {
+  max-width: 570px;
+  margin: 0 auto 35px;
+
+  color: #e8d0e3;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.explore-link {
+  display: inline-block;
+
+  padding: 15px 28px;
+
+  border: 1px solid #e7b5d8;
+  border-radius: 35px;
+
+  font-size: 11px;
+  letter-spacing: 1.5px;
+
+  transition: 0.3s;
+}
+
+.explore-link:hover {
+  background: #e8b4d2;
+  color: #211326;
+  transform: translateY(-4px);
+}
+
+.hero-bottom {
+  margin-top: 90px;
+  padding-top: 20px;
+
+  border-top: 1px solid #80617c;
+
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  color: #dec6da;
+}
+
+
+/* ===== 4. COLLECTION HEADING ===== */
+
+.collection-heading {
+  background: #190f20;
+  text-align: center;
+  padding: 80px 6% 55px;
+}
+
+.collection-heading h2 {
+  font-family: Georgia, serif;
+  font-weight: normal;
+  font-size: clamp(55px, 8vw, 105px);
+  margin: 15px 0;
+}
+
+.collection-heading h2 em {
+  color: #f0b1d7;
+  font-size: 0.7em;
+}
+
+.collection-heading p:last-child {
+  max-width: 480px;
+  margin: 0 auto;
+  line-height: 1.7;
+  color: #dfc5dd;
+}
+
+
+/* ===== 5. ERA COLLECTION WALL ===== */
+
+.era-wall {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 16px;
+
+  padding: 20px 5% 90px;
+  background: #190f20;
+}
+
+.era-tile {
+  grid-column: span 3;
+  min-width: 0;
+
+  position: relative;
+  padding: 15px;
+  overflow: hidden;
+
+  background: var(--tile-bg);
+  color: var(--tile-text);
+
+  border: 1px solid var(--tile-border);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* Different-sized collection pieces */
+
+.era-tile:nth-child(1),
+.era-tile:nth-child(5) {
+  grid-column: span 5;
+}
+
+.era-tile:nth-child(2),
+.era-tile:nth-child(6) {
+  grid-column: span 4;
+}
+
+.era-tile:nth-child(3),
+.era-tile:nth-child(7) {
+  grid-column: span 3;
+}
+
+.era-tile:nth-child(4),
+.era-tile:nth-child(8) {
+  grid-column: span 12;
+}
+
+.era-tile:nth-child(4) .tile-photo,
+.era-tile:nth-child(8) .tile-photo {
+  aspect-ratio: 2.8 / 1;
+}
+
+.era-tile:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.45);
+  z-index: 2;
+}
+
+.tile-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+
+  padding-bottom: 12px;
+
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+
+/* ===== 6. HOMEPAGE IMAGE BOXES ===== */
+
+.tile-photo {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: var(--tile-photo);
+  border: 1px solid rgba(255,255,255,0.3);
+}
+
+.photo-placeholder {
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-align: center;
+  padding: 15px;
+  opacity: 0.75;
+}
+
+.tile-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  transition: transform 0.5s ease;
+}
+
+.era-tile:hover img {
+  transform: scale(1.07);
+}
+
+.tile-bottom {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  padding-top: 18px;
+}
+
+.tile-number {
+  font-family: Georgia, serif;
+  font-size: 38px;
+  line-height: 1;
+  opacity: 0.55;
+}
+
+.tile-bottom h3 {
+  flex: 1;
+  min-width: 0;
+
+  font-family: Georgia, serif;
+  font-size: clamp(20px, 2.4vw, 40px);
+  font-weight: normal;
+  line-height: 1.05;
+
+  margin: 0;
+}
+
+.tile-arrow {
+  font-size: 30px;
+  transition: transform 0.3s;
+}
+
+.era-tile:hover .tile-arrow {
+  transform: translate(4px, -4px);
+}
+
+.tile-tag {
+  padding-top: 16px;
+  margin: 0;
+
+  font-size: 10px;
+  letter-spacing: 1px;
+  line-height: 1.6;
+  opacity: 0.85;
+}
+
+
+/* ==========================================
+   7. HOMEPAGE ERA COLORS
+   ========================================== */
+
+/* Dangerously in Love */
+
+.era-tile.dil {
+  --tile-bg: #293f67;
+  --tile-text: #eaf1ff;
+  --tile-border: #87b4e7;
+  --tile-photo: linear-gradient(
+    135deg,
+    #b6d8f7,
+    #41618d
+  );
+}
+
+/* B'Day */
+
+.era-tile.bday {
+  --tile-bg: #334b2e;
+  --tile-text: #f4eccb;
+  --tile-border: #9cbe7b;
+  --tile-photo: linear-gradient(
+    135deg,
+    #a4ca7e,
+    #245134
+  );
+}
+
+/* I Am... Sasha Fierce */
+
+.era-tile.iasf {
+  --tile-bg: #24242c;
+  --tile-text: #f4f4f7;
+  --tile-border: #a7a7af;
+  --tile-photo: linear-gradient(
+    135deg,
+    #efeff1,
+    #555565
+  );
+}
+
+/* 4 */
+
+.era-tile.four {
+  --tile-bg: #a03a53;
+  --tile-text: #fff0ca;
+  --tile-border: #ffd17d;
+  --tile-photo: linear-gradient(
+    120deg,
+    #f4c34d,
+    #ec777a,
+    #7299c4
+  );
+}
+
+/* BEYONCÉ */
+
+.era-tile.selftitled {
+  --tile-bg: #150b17;
+  --tile-text: #f5a6cb;
+  --tile-border: #bb528f;
+  --tile-photo: linear-gradient(
+    135deg,
+    #38152e,
+    #b83e7b,
+    #170a1a
+  );
+}
+
+/* Lemonade */
+
+.era-tile.lemonade {
+  --tile-bg: #d8b438;
+  --tile-text: #29221a;
+  --tile-border: #fff0a2;
+  --tile-photo: linear-gradient(
+    120deg,
+    #ffe57f,
+    #b28b2c
+  );
+}
+
+/* Renaissance */
+
+.era-tile.renaissance {
+  --tile-bg: #b6c5da;
+  --tile-text: #25314b;
+  --tile-border: #f5f7ff;
+  --tile-photo: linear-gradient(
+    135deg,
+    #8294bb,
+    #edf2ff,
+    #a0b1d1
+  );
+}
+
+.era-tile.renaissance h3 {
+  background: linear-gradient(
+    90deg,
+    #bf5189,
+    #d89543,
+    #519a69,
+    #4c81c9,
+    #9257bd
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Cowboy Carter */
+
+.era-tile.cowboy {
+  --tile-bg: #712f40;
+  --tile-text: #fff2dc;
+  --tile-border: #d4ab8a;
+  --tile-photo: linear-gradient(
+    100deg,
+    #813347,
+    #f5e7d7,
+    #415b84
+  );
+}
+
+
+/* ===== 8. ENDING SECTION ===== */
+
+.ending {
+  position: relative;
+  text-align: center;
+  padding: 100px 7%;
+
+  background:
+    radial-gradient(
+      circle at 50% 0%,
+      #754468,
+      transparent 65%
+    ),
+    #180f1f;
+
+  border-top: 1px solid #70516b;
+}
+
+.ending-star {
+  font-size: 45px;
+  color: #ecc0da;
+  margin-bottom: 25px;
+}
+
+.ending h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(45px, 7vw, 100px);
+  font-weight: normal;
+  line-height: 1.05;
+  margin-bottom: 35px;
+}
+
+.ending h2 em {
+  color: #f2b5d5;
+}
+
+.ending p {
+  max-width: 600px;
+  margin: 0 auto;
+
+  color: #dcc7da;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+
+/* ===== 9. HOMEPAGE FOOTER ===== */
+
+body > footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+
+  padding: 30px 5%;
+
+  background: #100a15;
+  border-top: 1px solid #74536d;
+
+  font-size: 10px;
+  letter-spacing: 1.2px;
+}
+
+body > footer a:hover {
+  color: #f6afd3;
+}
+
+
+/* ==========================================
+   INDIVIDUAL ERA COLLECTION PAGES
+   ========================================== */
+
+
+/* ===== 10. ERA PAGE COLORS ===== */
+
+body.era-page {
+  background: var(--era-bg);
+  color: var(--era-text);
+  min-height: 100vh;
+}
+
+/* DIL */
+
+body.era-page.dil {
+  --era-bg: #172943;
+  --era-text: #edf4ff;
+  --era-accent: #a4d0ff;
+  --era-frame: #42658e;
+}
+
+/* B'DAY */
+
+body.era-page.bday {
+  --era-bg: #193322;
+  --era-text: #f5efcc;
+  --era-accent: #bed894;
+  --era-frame: #486e43;
+}
+
+/* IASF */
+
+body.era-page.iasf {
+  --era-bg: #131316;
+  --era-text: #f2f2f4;
+  --era-accent: #c5c5d0;
+  --era-frame: #54545e;
+}
+
+/* 4 */
+
+body.era-page.four {
+  --era-bg: #9d3650;
+  --era-text: #fff2d0;
+  --era-accent: #ffcd77;
+  --era-frame: #dc7a73;
+}
+
+/* BEYONCÉ */
+
+body.era-page.selftitled {
+  --era-bg: #130b15;
+  --era-text: #f7b6d5;
+  --era-accent: #ff70b5;
+  --era-frame: #713054;
+}
+
+/* Lemonade */
+
+body.era-page.lemonade {
+  --era-bg: #b8992e;
+  --era-text: #221d17;
+  --era-accent: #fff0aa;
+  --era-frame: #e7cf61;
+}
+
+/* Renaissance */
+
+body.era-page.renaissance {
+  --era-bg: #333b56;
+  --era-text: #f4f5ff;
+  --era-accent: #d9e3ff;
+  --era-frame: #8d9cbd;
+}
+
+/* Cowboy Carter */
+
+body.era-page.cowboy {
+  --era-bg: #622c3a;
+  --era-text: #fff1dc;
+  --era-accent: #e8ba9a;
+  --era-frame: #b36f73;
+}
+
+
+/* ===== 11. ERA NAVIGATION ===== */
+
+.era-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+
+  padding: 22px 5%;
+
+  border-bottom: 1px solid var(--era-accent);
+
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.era-header a {
+  transition: color 0.2s;
+}
+
+.era-header a:hover {
+  color: var(--era-accent);
+  text-decoration: underline;
+}
+
+
+/* ===== 12. ERA INTRODUCTION ===== */
+
+.era-hero {
+  position: relative;
+  overflow: hidden;
+
+  padding: 85px 6% 75px;
+
+  background:
+    radial-gradient(
+      circle at 85% 15%,
+      var(--era-frame),
+      transparent 55%
+    );
+}
+
+.era-small {
+  color: var(--era-accent);
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.era-hero h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(55px, 9vw, 140px);
+  font-weight: normal;
+
+  line-height: 0.95;
+  letter-spacing: -3px;
+
+  margin: 30px 0;
+  overflow-wrap: anywhere;
+}
+
+.era-year {
+  font-family: Georgia, serif;
+  font-size: 40px;
+  color: var(--era-accent);
+  margin-bottom: 22px;
+}
+
+.era-hero p {
+  max-width: 620px;
+  margin-bottom: 0;
+
+  font-size: 16px;
+  line-height: 1.85;
+}
+
+
+/* ===== 13. COLLECTION HEADING ===== */
+
+.era-section-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 20px;
+
+  padding: 40px 6% 22px;
+
+  border-top: 1px solid var(--era-accent);
+  border-bottom: 1px solid var(--era-accent);
+}
+
+.era-section-title h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(30px, 5vw, 65px);
+  font-weight: normal;
+  margin: 0;
+}
+
+.era-section-title span {
+  font-size: 11px;
+  letter-spacing: 2px;
+  white-space: nowrap;
+}
+
+
+/* ===== 14. SIX-IMAGE GALLERY ===== */
+
+.era-gallery {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 22px;
+
+  padding: 35px 6% 90px;
+}
+
+.era-look {
+  grid-column: span 2;
+  min-width: 0;
+  margin: 0;
+}
+
+/* Editorial arrangement */
+
+.era-look:nth-child(1),
+.era-look:nth-child(4) {
+  grid-column: span 3;
+}
+
+.era-photo {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  width: 100%;
+  overflow: hidden;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(255,255,255,0.15),
+      transparent 60%
+    ),
+    var(--era-frame);
+
+  border: 1px solid var(--era-accent);
+}
+
+/* IMAGE HERE text */
+
+.era-photo span {
+  font-size: 15px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-align: center;
+  padding: 15px;
+
+  color: var(--era-text);
+}
+
+/* Actual photos */
+
+.era-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+
+  transition: transform 0.4s ease;
+}
+
+.era-look:hover .era-photo img {
+  transform: scale(1.07);
+}
+
+
+/* ===== 15. LOOK LABELS ===== */
+
+.era-look figcaption {
+  margin-top: 12px;
+  padding-top: 15px;
+
+  border-top: 1px solid var(--era-accent);
+}
+
+.era-look figcaption strong {
+  display: block;
+
+  font-family: Georgia, serif;
+  font-size: 23px;
+  font-weight: normal;
+}
+
+.era-look figcaption small {
+  display: block;
+
+  margin-top: 8px;
+
+  color: var(--era-accent);
+  font-size: 11px;
+  letter-spacing: 1.2px;
+}
+
+
+/* ===== 16. ERA-SPECIFIC EFFECTS ===== */
+
+/* Dangerously in Love: subtle silver glow */
+
+body.era-page.dil .era-photo {
+  box-shadow: 0 0 18px rgba(152,197,255,0.16);
+}
+
+/* B'Day: arched photo frames */
+
+
+body.era-page.bday .era-photo {
+  border-radius: 0;
+}
+
+
+/* IASF: sharp monochrome frames */
+
+body.era-page.iasf .era-photo {
+  border: 2px solid #d4d4df;
+  box-shadow: 5px 5px 0 rgba(255,255,255,0.1);
+}
+
+/* 4: playful color gradient */
+
+body.era-page.four .era-hero {
+  background:
+    radial-gradient(
+      circle at 85% 30%,
+      rgba(255,207,95,0.35),
+      transparent 50%
+    ),
+    linear-gradient(
+      125deg,
+      #9d3650,
+      #bb5673
+    );
+}
+
+/* BEYONCÉ: pink sparkles */
+
+body.era-page.selftitled {
+  background-image:
+    radial-gradient(
+      circle,
+      rgba(255,144,204,0.25) 1px,
+      transparent 2px
+    ),
+    radial-gradient(
+      circle,
+      rgba(255,255,255,0.2) 1px,
+      transparent 2px
+    );
+
+  background-size: 90px 90px, 145px 125px;
+}
+
+body.era-page.selftitled .era-hero {
+  background:
+    radial-gradient(
+      circle at 25% 45%,
+      rgba(190,45,123,0.3),
+      transparent 50%
+    ),
+    #130b15;
+}
+
+body.era-page.selftitled .era-photo {
+  box-shadow: 0 0 23px rgba(255,75,170,0.2);
+}
+
+/* Lemonade: golden frames */
+
+body.era-page.lemonade .era-photo {
+  border: 4px solid #5d4b19;
+}
+
+/* Renaissance: disco glitter */
+
+body.era-page.renaissance {
+  background-image:
+    radial-gradient(
+      circle,
+      rgba(255,255,255,0.5) 1px,
+      transparent 2px
+    ),
+    linear-gradient(
+      125deg,
+      #333b56,
+      #64718e,
+      #333b56
+    );
+
+  background-size: 90px 90px, cover;
+}
+
+body.era-page.renaissance .era-hero {
+  background-image:
+    radial-gradient(
+      circle,
+      rgba(255,255,255,0.9) 1px,
+      transparent 3px
+    ),
+    linear-gradient(
+      125deg,
+      #252b46,
+      #7484a5,
+      #282c45
+    );
+
+  background-size: 75px 75px, cover;
+}
+
+body.era-page.renaissance .era-hero h1 {
+  background: linear-gradient(
+    90deg,
+    #f3bad1,
+    #f4d897,
+    #b3ebc4,
+    #c0d0ff,
+    #e6bbf8
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+body.era-page.renaissance .era-photo {
+  box-shadow:
+    0 0 0 4px rgba(255,255,255,0.12),
+    0 15px 30px rgba(0,0,0,0.25);
+}
+
+/* Cowboy Carter: Western borders */
+
+body.era-page.cowboy {
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      transparent 0 100px,
+      rgba(255,255,255,0.025) 100px 101px
+    );
+}
+
+body.era-page.cowboy .era-photo {
+  border: 5px double #edc1a7;
+}
+
+
+/* ===== 17. ERA FOOTER ===== */
+
+.era-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+
+  padding: 35px 6% 50px;
+  border-top: 1px solid var(--era-accent);
+
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+.era-footer a:hover {
+  color: var(--era-accent);
+  text-decoration: underline;
+}
+
+
+/* ==========================================
+   18. RESPONSIVE DESIGN
+   ========================================== */
+
+@media (max-width: 900px) {
+
+  /* Homepage */
+
+  .era-tile,
+  .era-tile:nth-child(n) {
+    grid-column: span 6;
+  }
+
+  .era-tile:nth-child(n) .tile-photo {
+    aspect-ratio: 3 / 4;
+  }
+
+  /* Era galleries */
+
+  .era-look,
+  .era-look:nth-child(1),
+  .era-look:nth-child(4) {
+    grid-column: span 3;
+  }
+
+}
+
+
+@media (max-width: 600px) {
+
+  .top-bar > span {
+    display: none;
+  }
+
+  .hero {
+    min-height: 560px;
+    padding-top: 75px;
+  }
+
+  .hero h1 {
+    font-size: 14vw;
+    letter-spacing: -2px;
+  }
+
+  .hero-bottom {
+    margin-top: 75px;
+    flex-wrap: wrap;
+  }
+
+  .collection-heading {
+    padding: 60px 5% 45px;
+  }
+
+  .era-wall {
+    gap: 12px;
+    padding: 15px 4% 55px;
+  }
+
+  .era-tile,
+  .era-tile:nth-child(n) {
+    grid-column: span 12;
+  }
+
+  .era-tile:nth-child(n) .tile-photo {
+    aspect-ratio: 4 / 3;
+  }
+
+  .tile-bottom h3 {
+    font-size: 30px;
+  }
+
+  .ending {
+    padding: 75px 6%;
+  }
+
+  /* Individual pages */
+
+  .era-header {
+    padding: 20px 5%;
+  }
+
+  .era-header span {
+    display: none;
+  }
+
+  .era-hero {
+    padding: 65px 5% 50px;
+  }
+
+  .era-hero h1 {
+    font-size: clamp(48px, 12vw, 85px);
+    letter-spacing: -2px;
+  }
+
+  .era-section-title {
+    padding: 30px 5% 18px;
+  }
+
+  .era-gallery {
+    gap: 25px;
+    padding: 30px 5% 70px;
+  }
+
+  .era-look,
+  .era-look:nth-child(1),
+  .era-look:nth-child(4) {
+    grid-column: span 6;
+  }
+
+  .era-footer {
+    flex-direction: column;
+  }
+
+}
+
+
+/* ===== 19. REDUCED MOTION ===== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+
+}
